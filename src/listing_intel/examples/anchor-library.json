@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "building": "Bayline Tower (fictional example)",
+  "units": [
+    {
+      "anchor_id": "bayline-east-06-0806",
+      "tower": "East",
+      "stack": "06",
+      "unit": "0806",
+      "living_area_sf": 1210,
+      "terrace_sf": 123,
+      "floors": [4, 18],
+      "topology": "anchor-topology.json",
+      "source": "synthetic example shipped with listing-intel; not MLS data",
+      "notes": "2 bed / 2 bath corner line, terrace off the living room",
+      "penthouse": false
+    }
+  ]
+}

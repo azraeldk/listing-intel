@@ -1,0 +1,39 @@
+{
+  "listing_id": "EXAMPLE1206",
+  "listing_key": "example-1206",
+  "source": "reso",
+  "source_url": "",
+  "property_type": "Residential",
+  "property_sub_type": "Condominium",
+  "standard_status": "Active",
+  "mls_status": "Active",
+  "address": {
+    "street_number": "7600",
+    "street_name": "Bayline Dr",
+    "unit": "1206",
+    "city": "Miami Beach",
+    "state": "FL",
+    "postal_code": "33141",
+    "country": "US"
+  },
+  "beds": 2,
+  "baths_total": 2,
+  "baths_full": 2,
+  "baths_half": 0,
+  "living_area_sf": 1245,
+  "living_area_m2_value": null,
+  "lot_size_sf": null,
+  "list_price": 985000,
+  "close_price": null,
+  "year_built": 2019,
+  "subdivision": "BAYLINE TOWER EAST",
+  "building_name": "Bayline Tower East",
+  "latitude": 25.85,
+  "longitude": -80.12,
+  "public_remarks": "Bright corner residence with floor-to-ceiling glass, open kitchen, and a terrace off the living room. Full-service building with pool, gym, and valet.",
+  "photos": [],
+  "extra": {
+    "note": "synthetic example shipped with listing-intel; not MLS data"
+  },
+  "raw": {}
+}

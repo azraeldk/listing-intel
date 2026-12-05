@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=77"]   # PEP 639: SPDX license expression
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "listing-intel"
+version = "0.1.0"
+description = "RESO-native listing intelligence: photo-derived facts and anchor-based floor plans."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "listing-intel contributors" }]
+keywords = ["reso", "mls", "real-estate", "floor-plan", "vision", "glm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.optional-dependencies]
+images = ["pillow>=10"]
+dev = ["pytest>=8", "pillow>=10", "ruff>=0.17.6,<0.18", "build>=1.2"]
+
+[project.scripts]
+listing-intel = "listing_intel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/azraeldk/listing-intel"
+Repository = "https://github.com/azraeldk/listing-intel"
+Issues = "https://github.com/azraeldk/listing-intel/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+listing_intel = ["examples/*.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+# E4/E7/E9/F are ruff's defaults; the rest is the project's own bar. Keep the list
+# explicit so a ruff upgrade cannot silently widen it.
+select = ["E4", "E7", "E9", "F", "W", "I", "ISC", "UP", "RUF"]
+# RUF001-003 flag homoglyphs; the fixtures deliberately contain Cyrillic and
+# accented text, so the ambiguity warnings are noise here.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["listing_intel"]
+
+[tool.ruff.lint.per-file-ignores]
+# `__init__` sets __version__ before importing, so the imports sit below a statement.
+"src/listing_intel/__init__.py" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

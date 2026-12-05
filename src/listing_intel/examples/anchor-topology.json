@@ -1,0 +1,39 @@
+{
+  "unit": "0806",
+  "tower": "East",
+  "stack": "06",
+  "schematic": true,
+  "coordinate_system": {
+    "origin": "NW corner of the living room",
+    "x": "east",
+    "y": "south"
+  },
+  "rooms": [
+    {"id": "living_1", "type": "living_room", "label": "Living", "x": 0.0, "y": 0.0, "w": 5.6, "h": 5.2, "confidence": 1.0},
+    {"id": "kitchen_1", "type": "kitchen", "label": "Kitchen", "x": 5.6, "y": 0.0, "w": 4.0, "h": 2.6, "confidence": 1.0},
+    {"id": "dining_1", "type": "dining", "label": "Dining", "x": 5.6, "y": 2.6, "w": 4.0, "h": 2.6, "confidence": 1.0},
+    {"id": "closet_1", "type": "closet", "label": "Closet", "x": 0.0, "y": 5.2, "w": 1.6, "h": 1.4, "confidence": 1.0},
+    {"id": "hall_1", "type": "hallway", "label": "Hall", "x": 1.6, "y": 5.2, "w": 8.0, "h": 1.4, "confidence": 1.0},
+    {"id": "bed_1", "type": "bedroom", "label": "Bedroom 1", "x": 0.0, "y": 6.6, "w": 4.4, "h": 5.1, "confidence": 1.0},
+    {"id": "bath_1", "type": "bathroom", "label": "Bath 1", "x": 4.4, "y": 6.6, "w": 2.2, "h": 2.6, "confidence": 1.0},
+    {"id": "bath_2", "type": "bathroom", "label": "Bath 2", "x": 4.4, "y": 9.2, "w": 2.2, "h": 2.5, "confidence": 1.0},
+    {"id": "bed_2", "type": "bedroom", "label": "Bedroom 2", "x": 6.6, "y": 6.6, "w": 3.0, "h": 5.1, "confidence": 1.0},
+    {"id": "terrace_1", "type": "balcony", "label": "Terrace", "x": 0.0, "y": -2.6, "w": 4.4, "h": 2.6, "confidence": 1.0, "is_living_space": false}
+  ],
+  "connections": [
+    {"from_room_id": "living_1", "to_room_id": "terrace_1", "wall_on_from_room": "N", "connection_type": "sliding_door", "position_ratio": 0.5},
+    {"from_room_id": "living_1", "to_room_id": "kitchen_1", "wall_on_from_room": "E", "connection_type": "open", "position_ratio": 0.5},
+    {"from_room_id": "kitchen_1", "to_room_id": "dining_1", "wall_on_from_room": "S", "connection_type": "open", "position_ratio": 0.5},
+    {"from_room_id": "living_1", "to_room_id": "hall_1", "wall_on_from_room": "S", "connection_type": "open", "position_ratio": 0.6},
+    {"from_room_id": "dining_1", "to_room_id": "hall_1", "wall_on_from_room": "S", "connection_type": "open", "position_ratio": 0.5},
+    {"from_room_id": "hall_1", "to_room_id": "closet_1", "wall_on_from_room": "W", "connection_type": "door", "position_ratio": 0.5},
+    {"from_room_id": "hall_1", "to_room_id": "bed_1", "wall_on_from_room": "S", "connection_type": "door", "position_ratio": 0.5},
+    {"from_room_id": "hall_1", "to_room_id": "bath_1", "wall_on_from_room": "S", "connection_type": "door", "position_ratio": 0.5},
+    {"from_room_id": "hall_1", "to_room_id": "bed_2", "wall_on_from_room": "S", "connection_type": "door", "position_ratio": 0.4},
+    {"from_room_id": "bed_2", "to_room_id": "bath_2", "wall_on_from_room": "W", "connection_type": "door", "position_ratio": 0.5}
+  ],
+  "areas": {
+    "mls_living_area_sf": 1210,
+    "terrace_m2": 11.44
+  }
+}
